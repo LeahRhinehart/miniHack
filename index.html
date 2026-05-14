@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Minesweeper</h1>
+            <p class="subtitle">Find all the safe squares!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">Flags:</span>
+                <span id="flagCount" class="value">10</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Time:</span>
+                <span id="timer" class="value">0</span>s
+            </div>
+            <div class="info-item">
+                <span class="label">Status:</span>
+                <span id="status" class="value">Ready</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="newGameBtn" class="btn btn-primary">New Game</button>
+            <select id="difficulty" class="difficulty-select">
+                <option value="easy">Easy (8x8, 10 mines)</option>
+                <option value="medium" selected>Medium (12x12, 30 mines)</option>
+                <option value="hard">Hard (16x16, 99 mines)</option>
+            </select>
+        </div>
+
+        <div id="gameBoard" class="game-board"></div>
+
+        <div class="instructions">
+            <h3>How to Play</h3>
+            <ul>
+                <li><strong>Left Click:</strong> Reveal a square</li>
+                <li><strong>Right Click:</strong> Place/remove a flag</li>
+                <li><strong>Goal:</strong> Reveal all non-mine squares</li>
+                <li>The number on a square shows how many mines are nearby</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
